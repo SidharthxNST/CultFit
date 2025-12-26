@@ -1,0 +1,382 @@
+*{
+    margin: 0px;
+    padding: 0px;
+     box-sizing: border-box;
+}
+#navbar{
+    display: flex;
+    justify-content: space-between;
+}
+#img-logo{
+    
+    height: 60px;
+    width: 120px;
+}
+.icon{
+    display: flex;
+    gap: 10px;
+    margin: 20px;
+    font-size: 20px;
+}
+.elements{
+    display: flex;
+    justify-content: space-around;
+    font-size: 17px;
+    
+}
+.silder {
+    width: 100vw;
+    height: 50vh;           
+    overflow: hidden;
+    
+    margin: 10px;
+}
+
+
+.silding {
+    display: flex;
+    width: max-content;
+    padding: 10px;
+    animation: scroll 25s linear infinite;
+}
+
+
+.item3 {
+    flex: 0 0 100vw;         
+    height: 100vh; 
+    overflow: hidden;
+    padding: 10px;
+    
+}
+
+
+.item3 img {
+    width: 100%;
+    height: 50%;
+    object-fit: cover;
+    /* it fits the object in div */
+    border-radius: 1px solid black;
+    border-radius: 30px;
+}
+
+
+
+@keyframes scroll {
+    from {
+        transform: translateX(0);
+    }
+    to {
+        transform: translateX(-300vw); 
+    }
+}
+
+@media (max-width: 1024px) {
+
+    .navbar {
+        flex-wrap: wrap;
+        height: auto;
+        gap: 16px;
+        padding: 13px;
+    }
+    .elements{
+        overflow: scroll;
+        /* so this will help to scroll as soon as screen size gets smaller */
+        font-size: 10px;
+        gap: 30px;
+    }
+    
+
+    .silder {
+        height: 38vh;
+    }
+
+    .item3 {
+        height: 40vh;
+    }
+    .item img{
+        width: 200px;
+        height: 200px;
+
+    }
+    .head{
+        font-size: 30px;
+    }
+    
+}
+
+@media (max-width: 768px) {
+
+    .navbar{
+        flex-wrap: wrap;
+        height: auto;
+        gap: 10px;
+        padding: 10px;
+    }
+    .elements{
+        overflow: scroll;
+        font-size: 10px;
+    }
+    .silder {
+        height: 30vh;
+    }
+
+    .item4 img {
+        height: 100%;
+        border-radius: 15px;
+    }
+    .head{
+        font-size: 20px;
+    }
+   
+}
+
+@media (max-width: 480px) {
+
+    .navbar {
+        flex-wrap: wrap;
+        height: auto;
+        gap: 5px;
+        padding: 5px;
+    }
+    .elements{
+        overflow: scroll;
+    }
+    .item img{
+        width: 200px;
+        height: 200px;
+    }
+    .head{
+        font-size: 20px;
+    }
+    .silder {
+        height: 25vh;
+    }
+
+    
+}
+
+.poster img{
+    margin-right: auto;
+    margin-left: auto;
+    width: 100vw;
+    height: auto;
+    object-fit: cover;
+    margin-top: 10px ;
+    overflow: hidden;
+    display: block;
+   
+}
+#goals{
+    margin: 20px;
+    margin-left: 40px;
+}
+
+.fitness{
+    display: flex;
+    gap: 15px;
+}
+#fit{
+    margin: 20px;
+    /* margin-left: 40px; */
+    height: 39.5vh;
+    display: block;
+    margin-right: auto;
+    margin-left: auto;
+}
+#outfit{
+    margin: 20px;
+    margin-left: 40px;
+}
+
+.dresses{
+    display: flex;
+    gap: 15px;
+    
+}
+#dress{
+    margin: 20px;
+    /* margin-left: 40px; */
+    height: 40vh;
+    width: 19vw;
+    display: block;
+    margin-right: auto;
+    margin-left: auto;
+}
+#Arival{
+    margin: 20px;
+    margin-left: 40px;
+}
+
+.New{
+    display: flex;
+    gap: 15px;
+    
+}
+#Random{
+    margin: 20px;
+    /* margin-left: 40px; */
+    height: 35vh;
+    width: 22vw;
+    display: block;
+    margin-right: auto;
+    margin-left: auto;
+}
+#Habits{
+    margin: 20px;
+    margin-left: 40px;
+}
+
+.Habit{
+    display: flex;
+    gap: 15px;
+    
+}
+#H{
+    margin: 20px;
+    /* margin-left: 40px; */
+    max-width: 13vw;
+    height: auto;
+    display: block;
+    margin-right: auto;
+    margin-left: auto;
+    object-fit: cover;
+}
+#Trains{
+    margin: 20px;
+    margin-left: 40px;
+}
+
+.Train{
+    display: flex;
+    gap: 15px;
+    
+}
+#T{
+    margin: 20px;
+    /* margin-left: 40px; */
+    max-width: 13vw;
+    height: auto;
+    display: block;
+    margin-right: auto;
+    margin-left: auto;
+    object-fit: cover;
+}
+#Shoes{
+    margin: 20px;
+    margin-left: 40px;
+}
+
+.Shoe{
+    display: flex;
+    gap: 15px;
+    
+}
+#S{
+    margin: 20px;
+    /* margin-left: 40px; */
+    max-width: 13vw;
+    height: auto;
+    display: block;
+    margin-right: auto;
+    margin-left: auto;
+    object-fit: cover;
+}
+
+#Routines{
+    margin: 20px;
+    margin-left: 40px;
+}
+
+.Routine{
+    display: flex;
+    gap: 15px;
+    
+}
+#R{
+    margin: 20px;
+    /* margin-left: 40px; */
+    max-width: 14vw;
+    height: auto;
+    display: block;
+    margin-right: auto;
+    margin-left: auto;
+    object-fit: cover;
+}
+
+footer{
+    background-color: rgb(15, 13, 13);
+    color: white;
+    width: 100vw;
+    height: 75vh;
+}
+
+.footers{
+    margin-top: 50px;
+    margin-left: 80px;
+    margin-right: 80px;
+    margin-bottom: 50px;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    font-size: 15px;
+}
+.cultfit img{
+    width: 200px;
+    height: 80px;
+    margin-bottom: 20px;
+    margin-top: 20px;
+   
+}
+ul {
+  list-style-type: none;
+  
+  padding-left: 0;
+}
+li{
+    margin: 6px;
+    font-size: 15px;
+}
+.li1{
+    margin-top: 40px;
+    font-size: 15px;
+
+}
+.li2{
+    margin-top: 80px;
+}
+
+.cult i{
+    font-size: 30px;
+    margin-top: 50px;
+}
+.cultfit2{
+    margin-top: 50px;
+    margin-left: 80px;
+    margin-right: 80px;
+    margin-bottom: 100px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 13px;
+}
+li{
+    gap: 30px;
+}
+@media (max-width: 1024px) {
+
+    #goals {
+        flex-wrap: wrap;
+        height: auto;
+        gap: 16px;
+        padding: 13px;
+    }
+    .fitness{
+        overflow: scroll;
+        /* so this will help to scroll as soon as screen size gets smaller */
+        font-size: 10px;
+        gap: 30px;
+    }
+}  
+
+
+   
